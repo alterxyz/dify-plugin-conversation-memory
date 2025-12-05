@@ -74,7 +74,6 @@ def cloudflare_d1_query(
         return {"error": "invalid_parameter", "metadata": "sql_query cannot be empty"}
 
     query_params: List[Any] = []
-
     if params:
         try:
             query_params = json.loads(params)
